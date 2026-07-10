@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional & Welcoming Civil Law Counsel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .step-content { display: none; }
+        .step-content.active { display: block; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <svg class="w-8 h-8 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path></svg>
+                <span class="text-xl font-serif font-bold tracking-wide text-slate-900">John M. Keating, Esq.</span>
+            </div>
+            <nav class="space-x-6 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-amber-700 transition">About</a>
+                <a href="#intake" class="bg-amber-700 text-white px-4 py-2 rounded shadow hover:bg-amber-800 transition">Start Consultation</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="bg-gradient-to-br from-slate-900 via-slate-800 to-amber-950 text-white py-20 px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-serif font-bold mb-4 leading-tight">Navigating Civil Law with Clarity and Compassion</h1>
+            <p class="text-lg text-slate-300 mb-8">We understand that legal challenges can be overwhelming. Let's find out if we're the right fit for your needs and get you the exact help you deserve.</p>
+            <a href="#intake" class="inline-block bg-amber-600 hover:bg-amber-500 text-white font-semibold px-8 py-4 rounded-lg shadow-lg transition transform hover:-translate-y-0.5">
+                Check Your Case Eligibility
+            </a>
+        </div>
+    </section>
+
+    <main class="max-w-4xl mx-auto px-4 py-16" id="intake">
+        <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 border border-slate-100">
+            
+            <div class="mb-10">
+                <div class="flex justify-between text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">
+                    <span id="progress-text">Step 1: Scope Assessment</span>
+                    <span id="progress-percent">33%</span>
+                </div>
+                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                    <div id="progress-bar" class="bg-amber-700 h-full transition-all duration-300 w-1/3"></div>
+                </div>
+            </div>
+
+            <form id="intakeForm" onsubmit="event.preventDefault();">
+                
+                <div id="step1" class="step-content active space-y-6">
+                    <h2 class="text-2xl font-serif font-bold text-slate-900">Let's find out if we can help you</h2>
+                    <p class="text-slate-600">Our firm specializes in standard civil law (contracts, property disputes, personal injury, small business legalities). Please select the area that best describes your issue:</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <label class="border-2 border-slate-200 rounded-xl p-4 flex items-center space-x-3 cursor-pointer hover:border-amber-600 transition">
+                            <input type="radio" name="caseType" value="civil" class="h-4 w-4 text-amber-700 focus:ring-amber-500">
+                            <div>
+                                <p class="font-semibold text-slate-900">General Civil Law</p>
+                                <p class="text-xs text-slate-500">Contracts, disputes, civil litigation</p>
+                            </div>
+                        </label>
+                        <label class="border-2 border-slate-200 rounded-xl p-4 flex items-center space-x-3 cursor-pointer hover:border-amber-600 transition">
+                            <input type="radio" name="caseType" value="civil" class="h-4 w-4 text-amber-700 focus:ring-amber-500">
+                            <div>
+                                <p class="font-semibold text-slate-900">Property or Business Issues</p>
+                                <p class="text-xs text-slate-500">Real estate, business conflicts</p>
+                            </div>
+                        </label>
+                        <label class="border-2 border-slate-200 rounded-xl p-4 flex items-center space-x-3 cursor-pointer hover:border-amber-600 transition">
+                            <input type="radio" name="caseType" value="out-of-scope" class="h-4 w-4 text-amber-700 focus:ring-amber-500">
+                            <div>
+                                <p class="font-semibold text-slate-900">Criminal Defense</p>
+                                <p class="text-xs text-slate-500">Out of our practice area</p>
+                            </div>
+                        </label>
+                        <label class="border-2 border-slate-200 rounded-xl p-4 flex items-center space-x-3 cursor-pointer hover:border-amber-600 transition">
+                            <input type="radio" name="caseType" value="out-of-scope" class="h-4 w-4 text-amber-700 focus:ring-amber-500">
+                            <div>
+                                <p class="font-semibold text-slate-900">Family Law / Divorce</p>
+                                <p class="text-xs text-slate-500">Out of our practice area</p>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="pt-4 flex justify-end">
+                        <button type="button" onclick="evaluateScope()" class="bg-slate-900 text-white font-medium px-6 py-3 rounded-lg hover:bg-slate-800 transition">Next Step</button>
+                    </div>
+                </div>
+
+                <div id="step2" class="step-content space-y-6">
+                    <h2 class="text-2xl font-serif font-bold text-slate-900">Tell us more about your case</h2>
+                    <p class="text-slate-600">To help you effectively during our conversation, please provide as much background detail as possible.</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">Full Name</label>
+                            <input type="text" required class="w-full border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">Contact Phone</label>
+                            <input type="tel" required class="w-full border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1">Key Parties Involved</label>
+                        <p class="text-xs text-slate-500 mb-1">List any individuals, employers, or corporate entities relevant to this dispute to aid in conflict-of-interest screening.</p>
+                        <input type="text" required placeholder="e.g., John Doe, ABC Logistics Corp" class="w-full border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1">Case Timeline & Detailed Description</label>
+                        <p class="text-xs text-slate-500 mb-1">What happened, when did it happen, and have any legal actions or documents been filed yet?</p>
+                        <textarea rows="5" required placeholder="Provide a detailed overview here..." class="w-full border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-amber-500 focus:outline-none"></textarea>
+                    </div>
+
+                    <div class="pt-4 flex justify-between">
+                        <button type="button" onclick="goToStep(1)" class="text-slate-600 font-medium px-6 py-3 hover:text-slate-900 transition">Back</button>
+                        <button type="button" onclick="goToStep(3)" class="bg-slate-900 text-white font-medium px-6 py-3 rounded-lg hover:bg-slate-800 transition">Continue to Scheduling</button>
+                    </div>
+                </div>
+
+                <div id="step3" class="step-content space-y-6">
+                    <div class="text-center space-y-3">
+                        <div class="inline-flex bg-emerald-100 text-emerald-800 p-3 rounded-full">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h2 class="text-2xl font-serif font-bold text-slate-900">Your Case Qualifies for a Review</h2>
+                        <p class="text-slate-600 max-w-lg mx-auto">We've saved your information securely. To eliminate phone tag, select an available slot below to talk directly with counsel.</p>
+                    </div>
+                    
+                    <div class="border-2 border-dashed border-slate-200 rounded-xl p-8 bg-slate-50 text-center">
+                        <p class="text-slate-500 mb-4 font-medium">[Your Scheduling Tool Embed Goes Here]</p>
+                        <p class="text-xs text-slate-400 max-w-sm mx-auto">Swap this div out with an active inline HTML widget iframe from services like Calendly or HubSpot for fully hands-off calendar control.</p>
+                    </div>
+                </div>
+
+                <div id="alternative-routing" class="step-content space-y-6">
+                    <div class="border-l-4 border-amber-600 bg-amber-50 p-4 rounded-r-xl">
+                        <h3 class="font-serif font-bold text-amber-900 text-lg">Outside Our Practice Area</h3>
+                        <p class="text-sm text-amber-800 mt-1">While we cannot represent you for this specific concern, we highly recommend utilizing these trusted resources to find the specialized representation you need:</p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="p-4 border border-slate-200 rounded-xl hover:shadow-md transition">
+                            <h4 class="font-bold text-slate-900">1. State Bar Association Lawyer Referral Service</h4>
+                            <p class="text-sm text-slate-600 mb-2">Connects you with licensed attorneys specialized in criminal defense, family law, and corporate specialties within your county.</p>
+                            <a href="#" target="_blank" class="text-sm font-semibold text-amber-700 hover:underline">Find an Attorney &rarr;</a>
+                        </div>
+                        
+                        <div class="p-4 border border-slate-200 rounded-xl hover:shadow-md transition">
+                            <h4 class="font-bold text-slate-900">2. Legal Aid Society / Legal Services Corp</h4>
+                            <p class="text-sm text-slate-600 mb-2">Offers pro-bono or income-scaled legal assistance for family disputes, housing issues, and civil matters for eligible clients.</p>
+                            <a href="#" target="_blank" class="text-sm font-semibold text-amber-700 hover:underline">Check Financial Eligibility &rarr;</a>
+                        </div>
+
+                        <div class="p-4 border border-slate-200 rounded-xl hover:shadow-md transition">
+                            <h4 class="font-bold text-slate-900">3. County Court Self-Help Center</h4>
+                            <p class="text-sm text-slate-600 mb-2">Provides standard public access forms, procedural legal guidelines, and resources for individuals acting pro se.</p>
+                            <a href="#" target="_blank" class="text-sm font-semibold text-amber-700 hover:underline">Access Court Forms &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-100 flex justify-start">
+                        <button type="button" onclick="resetForm()" class="text-amber-700 font-semibold hover:text-amber-900 transition">&larr; Return to Form Start</button>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <section id="about" class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 text-center space-y-4">
+            <h3 class="text-white font-serif text-xl font-semibold">About Our Practice</h3>
+            <p class="text-sm max-w-2xl mx-auto leading-relaxed">Dedicated to clear, ethical, and structured civil solutions. By pre-screening our communication, we protect our firm's calendar ensuring that every retained client receives deep, uninterrupted attention and analytical research.</p>
+            <p class="text-xs text-slate-500 pt-4">&copy; 2026 [Lawyer Name], Esq. All Rights Reserved. Attorney Advertising. Disclaimer: Using this evaluation intake form does not create an attorney-client relationship.</p>
+        </div>
+    </section>
+
+    <script>
+        function goToStep(stepNumber) {
+            // Hide all views
+            document.querySelectorAll('.step-content').forEach(el => el.classList.remove('active'));
+            
+            // Show targeted step
+            document.getElementById('step' + stepNumber).classList.add('active');
+
+            // Adjust Progress indicators
+            const progressBar = document.getElementById('progress-bar');
+            const progressText = document.getElementById('progress-text');
+            const progressPercent = document.getElementById('progress-percent');
+
+            if(stepNumber === 1) {
+                progressBar.className = "bg-amber-700 h-full transition-all duration-300 w-1/3";
+                progressText.innerText = "Step 1: Scope Assessment";
+                progressPercent.innerText = "33%";
+            } else if (stepNumber === 2) {
+                progressBar.className = "bg-amber-700 h-full transition-all duration-300 w-2/3";
+                progressText.innerText = "Step 2: Case Discovery Context";
+                progressPercent.innerText = "66%";
+            } else if (stepNumber === 3) {
+                progressBar.className = "bg-emerald-600 h-full transition-all duration-300 w-full";
+                progressText.innerText = "Completed: Calendar Access Granted";
+                progressPercent.innerText = "100%";
+            }
+        }
+
+        function evaluateScope() {
+            const selectedCase = document.querySelector('input[name="caseType"]:checked');
+            
+            if(!selectedCase) {
+                alert("Please select a category options to continue.");
+                return;
+            }
+
+            if(selectedCase.value === 'out-of-scope') {
+                // Hide current active views
+                document.querySelectorAll('.step-content').forEach(el => el.classList.remove('active'));
+                // Route directly to alternative helpful resources
+                document.getElementById('alternative-routing').classList.add('active');
+                
+                // Adjust progress visual context to look complete but neutral
+                document.getElementById('progress-bar').className = "bg-slate-400 h-full w-full";
+                document.getElementById('progress-text').innerText = "Alternative Resources Provided";
+                document.getElementById('progress-percent').innerText = "100%";
+            } else {
+                // If within standard civil law scope, move to step 2 details gather
+                goToStep(2);
+            }
+        }
+
+        function resetForm() {
+            document.getElementById('intakeForm').reset();
+            goToStep(1);
+        }
+    </script>
+</body>
+</html>
